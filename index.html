@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe D Dream Offers</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#111;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px} .card{max-width:420px;width:100%;background:#1c1c1c;border-radius:20px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,.4);text-align:center}.logo{font-size:32px;font-weight:700;color:#f5c26b}.sub{color:#bbb;margin-bottom:20px}.offer{font-size:28px;font-weight:700;color:#ffd700;margin:20px 0}.btn{background:#f5c26b;color:#111;border:none;padding:14px 20px;border-radius:12px;font-weight:700;cursor:pointer;width:100%}.small{margin-top:12px;color:#888;font-size:13px}
+</style>
+</head>
+<body>
+<div class='card'>
+<div class='logo'>Cafe D Dream</div>
+<div class='sub'>Scan & Win Exclusive Offer 🎉</div>
+<div id='offer' class='offer'>Loading...</div>
+<button class='btn' onclick='newOffer()'>Try Another Offer</button>
+<div class='small'>Show this screen at counter to redeem.</div>
+</div>
+<script>
+const offers=[
+'10% OFF Today',
+'15% OFF on Couple Combo',
+'Buy 1 Get 1 Coffee',
+'Free Fries on ₹499+',
+'Free Cold Drink',
+'20% OFF Student Offer',
+'Free Brownie with Shake',
+'₹100 OFF on ₹999+',
+'Free Garlic Bread',
+'2 Mocktails for Price of 1',
+'Free Dessert',
+'25% OFF Pasta',
+'Free Extra Cheese',
+'Birthday Decor Discount',
+'Family Combo Special Price',
+'Free Ice Cream Scoop',
+'Lucky Table Reward 10% OFF',
+'Free Upgrade to Large Coffee',
+'₹50 OFF Burger Combo',
+'Weekend Surprise Offer'
+];
+function newOffer(){const pick=offers[Math.floor(Math.random()*offers.length)];document.getElementById('offer').innerText=pick;}
+newOffer();
+</script>
+</body>
+</html>
